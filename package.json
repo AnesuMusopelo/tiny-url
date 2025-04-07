@@ -1,0 +1,15 @@
+{
+  "name": "tiny-url",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tiny URL shortener (Express + lowdb, JSON file DB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "lowdb": "^7.0.1",
+    "nanoid": "^5.0.7"
+  }
+}
